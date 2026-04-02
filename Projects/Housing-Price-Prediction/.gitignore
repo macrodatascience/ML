@@ -1,0 +1,24 @@
+# environments
+.venv/
+
+# data
+data/processed/*.pkl
+
+# models
+models/
+*.pkl
+
+# outputs
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# notebooks
+.ipynb_checkpoints/
+
+# mlflow
+mlruns/
